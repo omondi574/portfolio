@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    line-height: 1.6;
+    background-color: aqua;
+    color: #333;
+
+}
+
+header {
+    background-color: goldenrod;
+    color: greenyellow;
+    text-align: center;
+    word-spacing: 20%;
+
+}
+
+nav {
+    margin-top: 1%;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 1rem;
+    position: fixed;
+    width: 80%;
+    left: 50%;
+    transform: translatex(-50%);
+    top: 1rem;
+    border-radius: 50px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 6px 6px rgba(0, 0, 0, 0.5);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 0.5rem 0;
+    font-size: 20px;
+    font-weight: 100;
+}
+
+nav ul li {
+    margin: 0 1rem;
+}
+
+nav ul li a {
+    color: blue;
+    text-decoration: none;
+}
+
+.section {
+    padding: 1rem;
+    background: aqua;
+    margin: 0.5px;
+
+}
+
+.heading {
+    margin-top: 10%;
+    color: blue;
+    font-family: fantasy, cursive;
+    font-weight: bolder;
+    padding: 0 0 0 40%;
+    left: 50px;
+    background-color: blur(10%);
+    animation: infinite;
+    animation-duration: 0.3ms;
+}
+
+.heading :hover {
+    color: black;
+
+}
+
+.hero {
+    width: 100%;
+    height: 35rem;
+    background-color: #333;
+}
+
+.slider {
+    display: flex;
+    overflow-x: auto;
+    gap: 1rem;
+    scroll-behavior: auto;
+}
+
+.slider img {
+    width: 100%;
+    max-width: 400px;
+    height: 300px;
+    border-radius: 10px;
+    flex-shrink: 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+}
+
+.slider img :hover {
+    transition: all;
+
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background: goldenrod;
+    color: chartreuse;
+    height: 2.5rem;
+    width: auto;
+}
